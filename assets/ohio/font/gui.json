@@ -1,0 +1,117 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\uf800": -1,
+    "\uf801": -2,
+    "\uf802": -4,
+    "\uf803": -8,
+    "\uf804": -16,
+    "\uf805": -32,
+    "\uf806": -64,
+    "\uf807": -128,
+    "\uf808": -256,
+    "\uf810": 1,
+    "\uf811": 2,
+    "\uf812": 4,
+    "\uf813": 8,
+    "\uf814": 16,
+    "\uf815": 32,
+    "\uf816": 64,
+    "\uf817": 128,
+    "\uf818": 256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/bank.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue100"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/atm.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue101"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/keypad.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue102"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/casino.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue103"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/ticket.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue104"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/map.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue105"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/vending.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue106"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/mail.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue107"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/news.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue108"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "ohio:gui/shop.png",
+   "ascent": 13,
+   "height": 256,
+   "chars": [
+    "\ue109"
+   ]
+  }
+ ]
+}
