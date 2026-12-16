@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": "SMP World: Debt Collector voice",
+    "pack_format": 97,
+    "supported_formats": [
+      15,
+      120
+    ],
+    "min_format": 15,
+    "max_format": 120
+  }
+}

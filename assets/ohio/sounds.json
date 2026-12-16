@@ -1,0 +1,82 @@
+{
+  "collector.arrive": {
+    "sounds": [
+      {
+        "name": "ohio:collector/arrive"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.howto": {
+    "sounds": [
+      {
+        "name": "ohio:collector/howto"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.nag_payup": {
+    "sounds": [
+      {
+        "name": "ohio:collector/nag_payup"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.nag_interest": {
+    "sounds": [
+      {
+        "name": "ohio:collector/nag_interest"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.nag_waiting": {
+    "sounds": [
+      {
+        "name": "ohio:collector/nag_waiting"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.nag_house": {
+    "sounds": [
+      {
+        "name": "ohio:collector/nag_house"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.worthless": {
+    "sounds": [
+      {
+        "name": "ohio:collector/worthless"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.more": {
+    "sounds": [
+      {
+        "name": "ohio:collector/more"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.paid": {
+    "sounds": [
+      {
+        "name": "ohio:collector/paid"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  },
+  "collector.leave": {
+    "sounds": [
+      {
+        "name": "ohio:collector/leave"
+      }
+    ],
+    "subtitle": "subtitles.ohio.collector"
+  }
+}
